@@ -1,2 +1,2 @@
 # INF-654-Week-12-Assignment-
-Continuous project that was last updated 11/10/25
+This is a Home Media Tracker that is meant to keep track of movies, books, or TV shows that a user has seen (or wants to consume). The main page will show some examples that include a note/review of each piece of media and then the user has the ability to customize and edit the website to reflect their own library/storage of media. This submission inclues the usage of Google's Firebase. It also utilizez IndexedDB for offline usage. Users will be able to add, remove, and edit the pieces of media they add to their library. 
